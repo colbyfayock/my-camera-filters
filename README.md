@@ -2,7 +2,6 @@
 
 Demo for tutorial [How to Add Webcam Photo Filters & Effects in React with Cloudinary](https://www.youtube.com/watch?v=r6a2sxMZSnQ)
 
-🚀 See Demo: https://my-camera-filters.netlify.app/
 
 📝 Article: https://spacejelly.dev/posts/how-to-add-webcam-photo-filters-effects-in-react-with-cloudinary/
 
